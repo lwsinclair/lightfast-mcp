@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/lightfastai-lightfast-mcp-badge.png)](https://mseep.ai/app/lightfastai-lightfast-mcp)
+
 # lightfast-mcp - MCP Server Implementations for Creative Applications
 
 **Production-ready MCP server implementations for creative applications** - Control Blender and other creative tools through the Model Context Protocol.
